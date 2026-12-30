@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0 (2026-12-30)
+
+- Ready for GitHub Pages, so that anyone can open the configurator with a link
+- three.js and the font come with the site, nothing loads from other servers
+- CSV download works in every browser
+
 ## 0.1.0 (2026-12-30)
 
 First version.

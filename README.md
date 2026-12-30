@@ -2,6 +2,8 @@
 
 3D configurator for the [MM-Fan GEN 2](https://github.com/MakaniMotion/mm-fan-gen2), a modular DIY fan. Put your fan together like a car: choose the build, a design and a logo, then get the matching parts list.
 
+**Open it:** https://makanimotion.github.io/mm-fan-gen2-configurator/
+
 ## What it does
 
 - **Build:** Desk or Stand, 1 to 4 MM-AIR modules, mains adapter or power bank
@@ -12,7 +14,7 @@
 
 ## Run it
 
-The site is plain HTML, CSS and JavaScript without a build step. three.js and the font load from a CDN.
+The site is plain HTML, CSS and JavaScript without a build step. It loads nothing from other servers: three.js 0.180.0 (MIT) and the font Archivo (OFL) are in `site/vendor/` with their licences.
 
 ```sh
 npm start        # http://localhost:8080
@@ -24,8 +26,6 @@ The smoke test needs `npm install` and `npx playwright install chromium` once, t
 npm test
 ```
 
-The CSV download button only shows up inside a Claude artifact. In a normal browser, use "Copy table".
-
 ## Structure
 
 | Path | Content |
@@ -36,6 +36,10 @@ The CSV download button only shows up inside a Claude artifact. In a normal brow
 | `site/data/main/bom.json` | Electronic and mechanical parts per module |
 | `site/data/prices-de.json` | Prices for Germany, researched by hand |
 | `tools/build-parts.mjs` | Creates `parts.json` |
+
+## Publishing
+
+Every change on `main` that touches `site/` goes live through GitHub Pages (`.github/workflows/pages.yml`). Pages needs the source "GitHub Actions" in the repository settings.
 
 ## Update the data
 
@@ -50,3 +54,7 @@ node tools/build-parts.mjs ../mm-fan-gen2 site/data/main/parts.json
 ## Versions
 
 Versions follow `MAJOR.MINOR.PATCH` and are listed in [CHANGELOG.md](CHANGELOG.md).
+
+## Licence of the fan data
+
+The 3D parts and part lists come from mm-fan-gen2 and stay under the [MakaniMotion Private Non-Commercial License](https://github.com/MakaniMotion/mm-fan-gen2/blob/main/LICENSE.md).
