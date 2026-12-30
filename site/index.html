@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>MM-Fan Configurator</title>
+<meta name="claude:search" content="Interactive 3D configurator for the modular MM-Fan GEN 2, similar to a car configurator. Choose Desk or Stand, number of fan modules, power source, a design theme, colours per module and a logo, and see the fan in 3D. It creates the matching build list with printed parts, shopping list, manufacturing files and a priced bill of materials for Germany.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+</head><body>
+<div id="stage" aria-label="3D preview"><div id="view"></div></div>
+<header><h1>MM-Fan</h1><p id="conf"></p></header>
+<button id="pricebtn" type="button" aria-label="Open prices"><b id="mini"></b><small>so far</small></button>
+<p id="load" role="status">Loading 3D model</p><p id="say" role="status"></p>
+<div id="tools"><button id="pwm" type="button"><i></i><b>33 %</b></button><button id="night" type="button" aria-label="Night light" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg></button><button id="boom" type="button" aria-label="Exploded view" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4-8 4-8-4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg></button><button id="fit" type="button" aria-label="Show everything"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+<div id="panel"><main>
+<section data-t="build" hidden><h2>Build</h2>
+<div class="seg" id="type" role="group" aria-label="Version"></div>
+<div class="row"><span>MM-AIR modules<small>up to 4</small></span><div class="step"><button id="minus" type="button" aria-label="One module less">−</button><output id="count">2</output><button id="plus" type="button" aria-label="One module more">+</button></div></div>
+<div class="seg" id="power" role="group" aria-label="Power source"></div>
+<label id="bankbox">Power bank<select id="bank"></select></label>
+<p class="note" id="pnote"></p></section>
+<section data-t="design"><h2>Design</h2><div id="themes" class="slide"></div>
+<h3>Single colour and classic</h3><div class="chips slide" id="presets"></div></section>
+<section data-t="col" hidden><h2>Colours</h2><div class="chips slide" id="mods"></div>
+<div class="seg" id="zone" role="group" aria-label="Part"></div>
+<p id="colname"></p><div id="sw" class="slide"></div>
+<div class="row"><label class="own">Custom colour<input type="color" id="own"></label><button id="all" type="button">Use on all modules</button></div></section>
+<section data-t="logo" id="logosec" hidden><h2>Logo</h2><p class="hint" id="logofor"></p>
+<div id="logos" class="slide"></div><div class="chips slide" id="says"></div>
+<label>Your own text<input id="txt" type="text" maxlength="28" placeholder="For example your name" autocomplete="off"></label>
+<button id="logoall" type="button">Use logo everywhere</button>
+<p class="note">Logos are preview only for now. The Gerber files in the list contain the original logo.</p></section>
+<section id="list" data-t="list" hidden><h2>Build list</h2><p id="sum"></p><p class="note" id="rel"></p><button id="copy" type="button" class="main">Copy list</button>
+<h3>Print</h3><ul id="prints"></ul><h3>Buy</h3><ul id="buy"></ul>
+<details><summary>Electronic parts</summary><ul id="elec"></ul></details>
+<h3>Boards and firmware</h3><ul id="files"></ul>
+<h3>Still open</h3><ul id="open"></ul></section>
+<section id="cost" data-t="cost" hidden><h2>Prices</h2><p class="hint">Total bill of materials for Germany, VAT included.</p><p id="total"></p><p class="note" id="totalnote"></p>
+<div class="chips"><button id="csv" type="button" hidden>Download CSV for Excel</button><button id="copyprice" type="button">Copy table</button></div>
+<div id="prices"></div><p class="note">Prices change, the shop's current price applies. Mouser prices are assumed to be net, with 19 % VAT added.</p></section>
+</main>
+<nav id="tabs" aria-label="Sections"><button type="button" data-t="build"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v6H7zM7 15h10v6H7zM9.500 9v6M14.500 9v6"/></svg><span>Build</span></button><button type="button" data-t="design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.300 5.700L20 11l-5.700 2.300L12 19l-2.300-5.700L4 11l5.700-2.300z"/></svg><span>Design</span></button><button type="button" data-t="col"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.400 6 11a6 6 0 0 1-12 0c0-4.600 6-11 6-11z"/></svg><span>Colours</span></button><button type="button" data-t="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 15.500v-7l4 3.500 4-3.500v7L12 12z"/></svg><span>Logo</span></button><button type="button" data-t="list"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><span>List</span></button><button type="button" data-t="cost"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6.500A7 7 0 1 0 18 17.500M4 10.500h9M4 13.500h8"/></svg><span>Price</span></button></nav></div>
+<script type="module" src="app.js"></script></body></html>

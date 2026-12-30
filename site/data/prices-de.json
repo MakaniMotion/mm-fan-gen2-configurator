@@ -1,0 +1,319 @@
+{
+ "country": "Germany",
+ "currency": "EUR",
+ "date": "2026-12-30",
+ "items": {
+  "RJ45 jack, vertical": {
+   "s": "Mouser",
+   "b": [
+    [
+     1,
+     2.94
+    ],
+    [
+     25,
+     2.77
+    ]
+   ],
+   "u": "https://www.mouser.de/de/ProductDetail/Wurth-Elektronik/615008160321?qs=OlC7AqGiEDmnhkTBXznxsQ%3D%3D"
+  },
+  "Fan header, 4-pin": {
+   "s": "Mouser",
+   "b": [
+    [
+     1,
+     0.497
+    ],
+    [
+     10,
+     0.425
+    ]
+   ],
+   "u": "https://www.mouser.de/de/ProductDetail/Molex/47053-1000?qs=ph4zPCVRuvqoDX7hrEhxNA%3D%3D"
+  },
+  "DC/DC converter 5 V to 5 V": {
+   "s": "Mouser",
+   "b": [
+    [
+     1,
+     3.8
+    ]
+   ],
+   "u": "https://www.mouser.de/de/ProductDetail/MEAN-WELL/SPUN02L-05?qs=%252B6g0mu59x7JG%2Fb%252BeMHDtlA%3D%3D"
+  },
+  "DC/DC converter 5 V to 12 V": {
+   "s": "Mouser",
+   "b": [
+    [
+     1,
+     15.98
+    ]
+   ],
+   "w": "Out of stock, Mouser expects more from 31 March 2027",
+   "u": "https://www.mouser.de/de/ProductDetail/MEAN-WELL/SKM10E-12?qs=5aG0NVq1C4zepCepGaAC5Q%3D%3D"
+  },
+  "RGB LED": {
+   "s": "Mouser",
+   "b": [
+    [
+     1,
+     0.43
+    ],
+    [
+     10,
+     0.427
+    ]
+   ],
+   "d": "2026-10-18",
+   "u": "https://www.mouser.de/de/ProductDetail/Wurth-Elektronik/150141M173100?qs=2kOmHSv6VfT%2Fmnpysgc7Ng%3D%3D"
+  },
+  "Electrolytic capacitor 100 µF, 35 V": {
+   "s": "Mouser",
+   "b": [
+    [
+     1,
+     0.133
+    ]
+   ],
+   "u": "https://www.mouser.de/de/ProductDetail/Wurth-Elektronik/860010573007?qs=0KOYDY2FL2%2FkmR1S6v%2F3Lg%3D%3D"
+  },
+  "NPN transistor": {
+   "s": "Mouser",
+   "b": [
+    [
+     1,
+     0.861
+    ],
+    [
+     10,
+     0.597
+    ]
+   ],
+   "u": "https://www.mouser.de/de/ProductDetail/onsemi/NSS40201LT1G?qs=JZRcihQa5buDxAwNVotiBw%3D%3D"
+  },
+  "USB-C receptacle": {
+   "s": "Mouser",
+   "b": [
+    [
+     1,
+     0.426
+    ]
+   ],
+   "u": "https://www.mouser.de/de/ProductDetail/Amphenol-FCI/10164359-00011LF?qs=MyNHzdoqoQLpQ%2FmSqA1%252BtQ%3D%3D"
+  },
+  "RJ45 jack, horizontal": {
+   "s": "Mouser",
+   "b": [
+    [
+     1,
+     3.93
+    ]
+   ],
+   "u": "https://www.mouser.de/de/ProductDetail/Wurth-Elektronik/615008160021?qs=OlC7AqGiEDnv55QyQjNbug%3D%3D"
+  },
+  "Schottky diode SS14": {
+   "s": "Mouser",
+   "b": [
+    [
+     1,
+     0.391
+    ]
+   ],
+   "u": "https://www.mouser.de/de/ProductDetail/onsemi/SS14?qs=mVVXn4M53U%252BvrBaFv5vr4w%3D%3D"
+  },
+  "Arduino Nano": {
+   "s": "reichelt",
+   "b": [
+    [
+     1,
+     19.7
+    ]
+   ],
+   "d": "2026-11-21",
+   "u": "https://www.reichelt.com/de/en/arduino-nano-v3-atmega-328-mini-usb-arduino-nano-p142943.html"
+  },
+  "Fan grill NA-FG1-12 Sx2": {
+   "s": "reichelt",
+   "b": [
+    [
+     1,
+     14.9
+    ]
+   ],
+   "u": "https://geizhals.de/noctua-na-fg1-12-lueftergitter-na-fg1-12-sx2-a2889426.html"
+  },
+  "RJ45 patch cable, 0.25 m": {
+   "s": "reichelt",
+   "b": [
+    [
+     1,
+     1.9
+    ]
+   ],
+   "u": "https://www.reichelt.de/de/de/shop/produkt/0_25_m_patchkabel_-_cat_7-rohkabel_schwarz-147388"
+  },
+  "Noctua NF-A12x25 G2 PWM": {
+   "s": "alza",
+   "b": [
+    [
+     1,
+     32.9
+    ]
+   ],
+   "u": "https://geizhals.de/noctua-nf-a12x25-g2-pwm-chromax-black-a3813201.html"
+  },
+  "Power bank UGREEN PB561": {
+   "s": "alza",
+   "b": [
+    [
+     1,
+     20.72
+    ]
+   ],
+   "u": "https://geizhals.de/ugreen-nexode-wireless-powerbank-10000mah-100w-25919-a3361899.html"
+  },
+  "Power bank Anker MagGo A1654": {
+   "s": "AnkerDirect (Amazon)",
+   "b": [
+    [
+     1,
+     56.97
+    ]
+   ],
+   "u": "https://geizhals.de/anker-maggo-power-bank-10k-weiss-a3137468.html"
+  },
+  "Power bank Anker Nano A1259": {
+   "s": "Boomstore",
+   "b": [
+    [
+     1,
+     36.96
+    ]
+   ],
+   "d": "2026-10-09",
+   "u": "https://geizhals.de/anker-533-power-bank-schwarz-a3012113.html"
+  },
+  "M3 × 6 mm screw": {
+   "s": "Befestigungsfuchs",
+   "k": 100,
+   "b": [
+    [
+     1,
+     2.26
+    ]
+   ],
+   "u": "https://www.befestigungsfuchs.de/schrauben/zylinderschrauben/innensechskant/100-zylinderschrauben-m3x6-mm-innensechskant-edelstahl-a2-50-din-912"
+  },
+  "M3 × 30 mm screw": {
+   "s": "Befestigungsfuchs",
+   "k": 100,
+   "b": [
+    [
+     1,
+     4.75
+    ]
+   ],
+   "u": "https://www.befestigungsfuchs.de/schrauben/zylinderschrauben/innensechskant/100-zylinderschrauben-m3x30-mm-innensechskant-edelstahl-a2-50-din-912"
+  },
+  "M3 washer": {
+   "s": "Befestigungsfuchs",
+   "k": 1000,
+   "b": [
+    [
+     1,
+     3.57
+    ]
+   ],
+   "u": "https://www.befestigungsfuchs.de/schrauben/zylinderschrauben/innensechskant/100-zylinderschrauben-m3x6-mm-innensechskant-edelstahl-a2-50-din-912"
+  },
+  "M3 threaded insert": {
+   "s": "ruthex",
+   "k": 100,
+   "b": [
+    [
+     1,
+     8.99
+    ]
+   ],
+   "u": "https://www.ruthex.de/en/products/ruthex-gewindeeinsatz-m3-100-stuck-rx-m3x5-7-messing-gewindebuchsen"
+  },
+  "Wooden leg 20 × 750 mm": {
+   "s": "ihr-holzshop.de",
+   "b": [
+    [
+     1,
+     3.39
+    ]
+   ],
+   "w": "Beech rod 1000 mm, cut to 750 mm",
+   "u": "https://www.ihr-holzshop.de/rundstab-buche-20x1000-mm"
+  },
+  "USB-C power supply, 5 V and at least 3 A": {
+   "s": "BerryBase",
+   "b": [
+    [
+     1,
+     7.9
+    ]
+   ],
+   "w": "Suggestion: Raspberry Pi 15 W, 5.1 V and 3 A, fixed USB-C cable. Currently not deliverable",
+   "u": "https://www.berrybase.de/offizielles-raspberry-pi-usb-c-netzteil-5-1v-3-0a-eu-schwarz"
+  }
+ },
+ "shops": {
+  "Mouser": {
+   "vat": 1.19,
+   "free": 75
+  },
+  "reichelt": {
+   "ship": 5.95
+  },
+  "alza": {
+   "ship": 4.99
+  },
+  "AnkerDirect (Amazon)": {
+   "ship": 0
+  },
+  "Boomstore": {
+   "ship": 6.96
+  },
+  "ruthex": {
+   "free": 22
+  },
+  "Befestigungsfuchs": {
+   "free": 100
+  },
+  "ihr-holzshop.de": {},
+  "BerryBase": {
+   "free": 200
+  }
+ },
+ "filament": {
+  "date": "2026-10-21",
+  "u": "https://geizhals.de/bambu-lab-matte-pla-v209939.html",
+  "p": {
+   "Ivory White": 16.99,
+   "Bone White": 16.99,
+   "Desert Tan": 16.99,
+   "Latte Brown": 16.99,
+   "Terracotta": 16.99,
+   "Dark Brown": 19.99,
+   "Dark Chocolate": 11.04,
+   "Ash Gray": 15.99,
+   "Nardo Gray": 16.99,
+   "Charcoal": 19.99,
+   "Dark Blue": 19.99,
+   "Marine Blue": 19.99,
+   "Ice Blue": 19.99,
+   "Dark Green": 14.94,
+   "Grass Green": 19.99,
+   "Lemon Yellow": 16.99,
+   "Mandarin Orange": 19.99,
+   "Scarlet Red": 19.99,
+   "Dark Red": 19.99,
+   "Plum": 16.99,
+   "Lilac Purple": 19.99,
+   "Sakura Pink": 16.99
+  }
+ }
+}
