@@ -1,9 +1,11 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>MM-Fan Configurator</title>
 <meta name="claude:search" content="Interactive 3D configurator for the modular MM-Fan GEN 2, similar to a car configurator. Choose Desk or Stand, number of fan modules, power source, a design theme, colours per module and a logo, and see the fan in 3D. It creates the matching build list with printed parts, shopping list, manufacturing files and a priced bill of materials for Germany.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<meta name="description" content="Put together your own MM-Fan GEN 2 in 3D: modules, colours and logo, with the matching parts list.">
+<meta property="og:title" content="MM-Fan Configurator">
+<meta property="og:description" content="Put together your own MM-Fan GEN 2 in 3D.">
 <link rel="stylesheet" href="style.css">
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
 </head><body>
 <div id="stage" aria-label="3D preview"><div id="view"></div></div>
 <header><h1>MM-Fan</h1><p id="conf"></p></header>

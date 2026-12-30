@@ -160,7 +160,9 @@ $('logoall').onclick=()=>{const v=S.logo[logoId()||'air0'];set({own:Object.keys(
 $('pwm').onclick=()=>{set({pwm:(S.pwm+1)%4});say(STAGES[S.pwm][0]?'Fan at '+STAGES[S.pwm][0]+' %':'Fan off')};$('night').onclick=()=>{set({night:!S.night});say(S.night?'Night light':'Daylight')};$('fit').onclick=()=>scene3?.fit();$('boom').onclick=e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);scene3?.explode(on);say(on?'Exploded view':'Assembled')};
 $('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(copyText);b.textContent='Copied'}catch{b.textContent='Copying did not work here'}setTimeout(()=>b.textContent='Copy list',1800)};
 
-(async()=>{const d=await window.claude?.use?.('downloads');if(!d)return;const b=$('csv');b.hidden=false;b.onclick=async()=>{try{await d.save({filename:'mm-fan-total-bom.csv',data:csvText})}catch{b.textContent='Not saved';setTimeout(()=>b.textContent='Download CSV for Excel',1800)}}})().catch(()=>{});
+/* CSV download: Claude artifacts use their own save function, other browsers a normal file link */
+(async()=>{const c=window.claude,d=c?.use?await c.use('downloads'):null;if(c&&!d)return;const b=$('csv'),name='mm-fan-total-bom.csv',link=()=>{const u=URL.createObjectURL(new Blob([csvText],{type:'text/csv;charset=utf-8'})),a=el('a',{href:u,download:name});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),10000)};
+ b.hidden=false;b.onclick=async()=>{try{d?await d.save({filename:name,data:csvText}):link()}catch{b.textContent='Not saved';setTimeout(()=>b.textContent='Download CSV for Excel',1800)}}})().catch(()=>{});
 $('copyprice').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(csvText.slice(1).replace(/;/g,'\t'));b.textContent='Copied'}catch{b.textContent='Copying did not work here'}setTimeout(()=>b.textContent='Copy table',1800)};
 
 /* ---------- 3D ---------- */

@@ -1,6 +1,6 @@
 {
   "name": "mm-fan-gen2-configurator",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "3D configurator for the MM-Fan GEN 2",
